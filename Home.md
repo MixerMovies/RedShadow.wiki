@@ -1,4 +1,6 @@
-#Welcome to the RedShadow wiki!
+
+***
+#Welcome to the RedShadow Wiki!
 
 ###Rules
 
