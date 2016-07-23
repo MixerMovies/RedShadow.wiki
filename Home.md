@@ -36,7 +36,9 @@ Pers en mening vrijheden
 
 Het parlement is MM.
 
-Auto's mogen alleen i.t.m. de raad komen van een planeet.
+Auto's mogen alleen i.t.t. de raad komen van een planeet.
+
+
 
 ###Map
 
