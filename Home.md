@@ -38,7 +38,11 @@ Het parlement is MM.
 
 Auto's mogen alleen i.t.t. de raad komen van een planeet.
 
+Stelen is verboden
 
+Leger mag iedereen oppakken
+
+Corruptie bestaat niet
 
 ###Map
 
