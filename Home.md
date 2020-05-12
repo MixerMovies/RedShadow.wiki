@@ -4,7 +4,7 @@
 
 ### Map
 
-https://drive.google.com/open?id=0B8hgyYWKYzDGMVBQa0J0U3RjYXc
+![Plattegrond model Tower City](https://drive.google.com/file/d/1iKdtaidEH5Z8jkNPAEcQneIfJ7I7kFaH/view?usp=sharing)
 
 ###
 
